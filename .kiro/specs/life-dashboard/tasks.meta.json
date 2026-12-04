@@ -1,0 +1,252 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold HTML structure and CSS design tokens": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413334807
+      },
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413342601
+      },
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413447037
+      }
+    ],
+    "2.1 Define the `STORAGE_KEYS` constant and all six keys: `life_dashboard_tasks`, `life_dashboard_links`, `life_dashboard_user_name`, `life_dashboard_theme`, `life_dashboard_pomodoro_mins`, `life_dashboard_sort_order`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413334974
+      },
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413450485
+      },
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413492522
+      }
+    ],
+    "2.2 Implement `applyTheme(theme)` — adds/removes `dark-mode` class on `<body>` and updates the toggle button label; call it on load with the stored theme or `\"light\"` default": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335114
+      },
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413496579
+      }
+    ],
+    "3.1 Implement `getGreetingText(hour)` — returns `\"Good Morning\"` for hours 0–11, `\"Good Afternoon\"` for 12–17, `\"Good Evening\"` for 18–23": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335257
+      },
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413499756
+      }
+    ],
+    "3.3 Implement `updateClockAndGreeting()` — formats current time as `HH:MM:SS` (zero-padded), formats date with `toLocaleDateString` options `{weekday:\"long\", year:\"numeric\", month:\"long\", day:\"numeric\"}`, derives greeting via `getGreetingText`, appends `, <name>` when `userName` is non-empty; call once on load and schedule with `setInterval` at 1000 ms": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335377
+      }
+    ],
+    "3.5 Wire name-entry form: `edit-name-btn` reveals `name-form` and focuses `name-input`; `cancel-name-btn` hides `name-form` without changes; `name-form` submit trims input, rejects empty strings, persists to `localStorage`, hides form, calls `updateClockAndGreeting()`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335466
+      }
+    ],
+    "4. Checkpoint — Greeting and theme smoke test": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335550
+      }
+    ],
+    "5.1 Implement `formatTime(seconds)` — converts an integer `[0, 10800]` to `MM:SS` with zero-padding": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335651
+      }
+    ],
+    "5.3 Implement `ringOffset(remaining, total)` — returns `circumference × (1 − remaining / total)` where `circumference = 326.73`; clamps to `[0, 326.73]`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335748
+      }
+    ],
+    "5.5 Implement `updateTimerRing()` — reads `remainingSeconds` and `totalSeconds`, sets `stroke-dashoffset` on `#timer-ring-progress` via `ringOffset`, adds/removes class `warning` based on `remainingSeconds < 300`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335836
+      }
+    ],
+    "6.1 Initialise timer state: load `pomodoroMinutes` from `localStorage` or default `25`; set `remainingSeconds = pomodoroMinutes * 60`; call `renderTimer()` and `updateTimerRing()` on load": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335921
+      }
+    ],
+    "6.2 Wire `pomodoro-config-form` submit: parse input as integer, reject values outside `[1, 180]` or non-integer (silent ignore), clear running interval, update `pomodoroMinutes`, persist to `localStorage`, reset `remainingSeconds`, call `renderTimer()`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413335997
+      }
+    ],
+    "6.3 Wire `start-timer-btn`: no-op if `timerInterval !== null`; start `setInterval` at 1000 ms that decrements `remainingSeconds`, calls `renderTimer()`, and on reaching zero clears the interval and notifies the user": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336082
+      }
+    ],
+    "7. Checkpoint — Timer smoke test": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336172
+      }
+    ],
+    "8.1 Implement `saveTasks()` — serialises the `tasks` array to `localStorage` under `life_dashboard_tasks`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336274
+      }
+    ],
+    "8.2 Implement `renderTasks()` — clears `#task-list`, iterates `getSortedTasks()`, builds each `<li>` with: a checkbox (checked state = `task.completed`), a `<span>` with class `task-text` (plus class `completed` when done), an Edit button, and a Delete button; appends to list": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336359
+      }
+    ],
+    "8.3 Wire `task-form` submit: trim input, reject empty, check for case-insensitive duplicate across `tasks` array — if duplicate call `showTaskError`; otherwise push `{ id: Date.now(), text, completed: false }`, call `saveTasks()`, `renderTasks()`, clear input": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336457
+      }
+    ],
+    "8.5 Wire checkbox `change` handler in `renderTasks`: update `task.completed`, call `saveTasks()` and `renderTasks()`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336546
+      }
+    ],
+    "9.1 Replace the Edit button handler in `renderTasks` with an inline edit flow: clicking Edit replaces the `<span>` with a `.task-edit-input` pre-filled with `task.text` and focuses it; replaces Edit with Save and Cancel buttons": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336631
+      }
+    ],
+    "9.2 Wire Save: trim new value, reject empty, check case-insensitive duplicate against all other tasks — if duplicate call `showTaskError`; otherwise update `task.text`, call `saveTasks()` and `renderTasks()`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336716
+      }
+    ],
+    "10.1 Implement `getSortedTasks()` — returns a shallow copy of `tasks` sorted by the current `sortOrder`: `\"default\"` (insertion order), `\"az\"` (localeCompare), `\"za\"` (reverse localeCompare), `\"pending\"` (incomplete first), `\"completed\"` (complete first); never mutates the original array": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336806
+      }
+    ],
+    "10.3 Populate `#task-sort-select` options (values: `default`, `az`, `za`, `pending`, `completed`); on load set `select.value` to the stored `sortOrder`; wire `change` handler to update `sortOrder`, persist to `localStorage`, call `renderTasks()`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336896
+      }
+    ],
+    "11. Checkpoint — Task module tests": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413336992
+      }
+    ],
+    "12.1 Implement `normalizeUrl(raw)` — trims input; if it already starts with `http://` or `https://` (case-insensitive), return as-is; otherwise prepend `https://`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337077
+      }
+    ],
+    "12.3 Implement `saveLinks()` — serialises `quickLinks` to `localStorage` under `life_dashboard_links`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337169
+      }
+    ],
+    "12.4 Implement `renderLinks()` — clears `#links-container`, builds a `.link-pill` for each link containing an `<a>` with `target=\"_blank\" rel=\"noopener noreferrer\"` and a remove button with `aria-label`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337257
+      }
+    ],
+    "12.5 Wire `link-form` submit: trim name and raw URL, skip if either is empty, call `normalizeUrl` on the URL, push `{ id: Date.now(), name, url }`, call `saveLinks()`, `renderLinks()`, clear both inputs": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337349
+      }
+    ],
+    "13.1 Style the `.dashboard` as a two-column CSS Grid (`grid-template-columns: repeat(2, 1fr)`) with the `.greeting-card` spanning both columns (`grid-column: 1 / -1`)": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337434
+      }
+    ],
+    "13.2 Add `@media (max-width: 720px)` breakpoint that sets `.dashboard` to a single column; adjust font sizes for `.clock` and `.greeting` as needed": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337523
+      }
+    ],
+    "14.1 Ensure the top-level `DOMContentLoaded` callback reads all six `localStorage` keys first, then calls each module's init in order: `applyTheme` → `updateClockAndGreeting` + `setInterval` → timer init → `renderTasks` → `renderLinks`": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337675
+      }
+    ],
+    "15. Final checkpoint — Full integration and all tests pass": [
+      {
+        "executionId": "9d01d34f-8a05-4c16-adca-df7775777c3b",
+        "chatSessionId": "sess_90638136-3f5a-491d-9b15-8d68e91961fc",
+        "timestamp": 1796413337758
+      }
+    ]
+  }
+}
